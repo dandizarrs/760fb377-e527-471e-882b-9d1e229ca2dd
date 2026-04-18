@@ -1,0 +1,4 @@
+1776553471s 1 https://dandiarchive.s3.amazonaws.com/zarr/760fb377-e527-471e-882b-9d1e229ca2dd/intervals/stimulus_table/id/.zarray?versionId=oh0Yy5v80Zb1ytl9h0Z6xNxXW38s36QI
+1776553471s 1 https://api.dandiarchive.org/api/zarr/760fb377-e527-471e-882b-9d1e229ca2dd/files?prefix=intervals%2Fstimulus_table%2Fid%2F.zarray&download=true
+1776553471s 1 https://dandiarchive.s3.amazonaws.com/zarr/760fb377-e527-471e-882b-9d1e229ca2dd/intervals/stimulus_table/stimulus_condition_id/.zarray?versionId=7n50dIHPHFu9NLCqUcT6ig587zXFwBTE
+1776553471s 1 https://api.dandiarchive.org/api/zarr/760fb377-e527-471e-882b-9d1e229ca2dd/files?prefix=intervals%2Fstimulus_table%2Fstimulus_condition_id%2F.zarray&download=true
